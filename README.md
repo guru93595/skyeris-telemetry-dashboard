@@ -49,21 +49,21 @@ Bash
 npm run dev
 The application will be accessible at the localhost URL provided by Vite.
 
-5. Deliverables Checklist
-[x] Backend generates a continuous stream of data at a regular interval.
+## 5. Deliverables Checklist
+Backend generates a continuous stream of data at a regular interval.
 
-[x] Stream is exposed over a real-time transport (WebSockets).
+Stream is exposed over a real-time transport (WebSockets).
 
-[x] Serves multiple data series simultaneously.
+Serves multiple data series simultaneously.
 
-[x] Requires no manual triggering.
+Requires no manual triggering.
 
-[x] Frontend connects to the stream and receives data in real-time.
+Frontend connects to the stream and receives data in real-time.
 
-[x] Renders at least two different chart types.
+Renders at least two different chart types.
 
-[x] Displays at least three live KPI cards.
+Displays at least three live KPI cards.
 
-[x] No page refresh required for updates.
+No page refresh required for updates.
 
-[x] Clean and readable layout.
+Clean and readable layout.
