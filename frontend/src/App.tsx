@@ -107,8 +107,20 @@ function App() {
           </ResponsiveContainer>
         </div>
 
+        </div>{/* Chart 3: Line Chart for Temperature */}
+        <div style={chartContainerStyle}>
+          <h3 style={{ textAlign: 'center', color: '#333' }}>Live Temperature Tracking</h3>
+          <ResponsiveContainer width="100%" height={300}>
+            <LineChart data={dataHistory}>
+              <CartesianGrid strokeDasharray="3 3" stroke="#eee" />
+              <XAxis dataKey="time" />
+              <YAxis domain={['dataMin - 5', 'dataMax + 5']} />
+              <Tooltip />
+              <Line type="monotone" dataKey="temperature_c" stroke="#f59e0b" strokeWidth={3} isAnimationActive={false} />
+            </LineChart>
+          </ResponsiveContainer>
+        </div>
       </div>
-    </div>
   );
 }
 
